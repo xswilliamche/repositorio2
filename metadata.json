@@ -1,0 +1,5 @@
+{
+  "name": "Oral B Dental Management MVP",
+  "description": "A Minimum Viable Product for a dental management system named 'Oral B'. This application allows administrative staff to manage patients and appointments, and enables patients to book their own appointments online.",
+  "requestFramePermissions": []
+}
